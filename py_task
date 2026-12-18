@@ -1,0 +1,34 @@
+Sales = []
+day_sales = {}
+day = 1
+while True:
+    try:
+        amount=float(input(f"enter sales for day {day}: "))
+
+        if amount < 0:
+            break
+
+        Sales.append(amount)
+        day_sales[day] = amount
+        day += 1
+    except ValueError:
+        print("please enter a numeric value")
+def Total_Sales(sales):
+    return sum(sales)
+def Avg_Sales(sales):
+    return sum(sales) / len(sales)
+def max_Sales(sales):
+    return max(sales)
+def min_Sales(sales):
+    return min(sales)
+
+print("\nDaily Sales:", Sales)
+print("Day Dictionary:", day_sales)
+
+print("Total Sales:", Total_Sales(Sales))
+print("Average Sales:", Avg_Sales(Sales))
+print("Max Sales:", max_Sales(Sales))
+print("Min Sales:", min_Sales(Sales))
+
+
+
